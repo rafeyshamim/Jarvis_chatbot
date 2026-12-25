@@ -1,9 +1,11 @@
+> **There is a newer app:** [Jarvis-Voice-Assistant](https://github.com/rafeyshamim/Jarvis-Voice-Assistant) does text chat and voice in one terminal window. This repository is the simple first version.
+
 # 🤖 Jarvis – Gemini AI Chatbot
 
 **Author**: Mohd Rafey  
 **Date**: 29 April 2025
 
-Jarvis is an intelligent chatbot built using Google’s **Gemini 2.0 Flash** model. Designed as a virtual assistant, Jarvis can provide smart, AI-generated responses through natural language understanding. This version includes an introductory script where Jarvis introduces itself and credits its creator.
+Jarvis is an intelligent chatbot built using Google’s **Gemini** models. Designed as a virtual assistant, Jarvis can provide smart, AI-generated responses through natural language understanding. This version includes an introductory script where Jarvis introduces itself and credits its creator.
 
 ---
 
@@ -29,13 +31,13 @@ Jarvis is an intelligent chatbot built using Google’s **Gemini 2.0 Flash** mod
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/jarvis-gemini-chatbot.git
-cd jarvis-gemini-chatbot
+git clone https://github.com/rafeyshamim/Jarvis_chatbot.git
+cd Jarvis_chatbot
 ```
 
 ### 2. Install Dependencies
 
-Make sure you have [Python 3.8+](https://www.python.org/downloads/) installed, then:
+Make sure you have [Python 3.10+](https://www.python.org/downloads/) installed, then:
 
 ```bash
 pip install -r requirements.txt
@@ -43,20 +45,14 @@ pip install -r requirements.txt
 
 ### 3. Set Your API Key
 
-Edit the script and replace:
+Get a free key from [Google AI Studio](https://aistudio.google.com/apikey) and set it as an environment variable:
 
-```python
-client = genai.Client(api_key="your_api_here")
+```bash
+export GEMINI_API_KEY="your key"        # Linux, macOS
+$env:GEMINI_API_KEY = "your key"        # Windows PowerShell
 ```
 
-with your **Gemini API key** from [Google AI Studio](https://makersuite.google.com/app).
-
-Alternatively, use environment variables for safety:
-
-```python
-import os
-client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
-```
+The model is `gemini-3.8-flash`. To use another one, set `JARVIS_MODEL`.
 
 ### 4. Run the Script
 
@@ -93,5 +89,5 @@ This project is open for educational and personal use. Feel free to modify and e
 
 Built with ❤️ by **Mohd Rafey**, student at **SKIT College Jaipur**.
 
-[GitHub](https://github.com/rafeyshamim) • [LinkedIn]([https://www.linkedin.com/](https://www.linkedin.com/in/rafey-shamim-87657b291/)) 
+[GitHub](https://github.com/rafeyshamim) • [LinkedIn](https://www.linkedin.com/in/rafey-shamim-87657b291/) 
 

@@ -13,7 +13,7 @@ Steps to Run the Chatbot:
 3. Run the following command in the terminal:
     pip install -r requirements.txt
 
-4. Open both client.py and main.py, and replace the placeholder with your own Gemini API key from your Gemini account.
+4. Set the environment variable GEMINI_API_KEY to your own Gemini API key (see README.md). Do not write the key in the code.
 
 Important: Do not use someone else’s API key — it’s a cyber offense.
 
