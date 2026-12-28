@@ -12,7 +12,8 @@ Jarvis is an intelligent chatbot built using Google’s **Gemini** models. Desig
 ## 🧠 What Can Jarvis Do?
 
 - Introduce itself with a custom personality
-- Generate context-aware responses using Gemini AI
+- Answer your questions using Gemini AI
+- Read its answers aloud, if the computer has a speech engine (on Linux: `espeak-ng`)
 - Ideal for extending into a full-featured voice or text assistant
 
 ---
@@ -22,6 +23,7 @@ Jarvis is an intelligent chatbot built using Google’s **Gemini** models. Desig
 | Tech              | Purpose                          |
 |------------------|----------------------------------|
 | `google-genai`   | Access Gemini AI content models  |
+| `pyttsx3`        | Reads the answers aloud          |
 | `Python`         | Scripting and logic              |
 
 ---
@@ -67,9 +69,6 @@ python main.py
 The script uses the following prompt to instruct Jarvis:
 
 > "You are a chatbot named Jarvis. Your purpose is to provide information. Start by introducing yourself to the user. Your creator's name is Rafey. He is a student at SKIT College Jaipur."
-
----
-
 
 ---
 
